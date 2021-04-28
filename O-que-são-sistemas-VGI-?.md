@@ -1,0 +1,1 @@
+<p>Sistemas de Informação Geográfica Voluntária (do inglês "Voluntereed Geographic Systems" - VGI) são sistemas que utilizam da informação voluntária como fonte de conteúdo.</p>
